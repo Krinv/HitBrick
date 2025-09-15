@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C162CE9-ED3A-4709-AAF9-41A27FA72935}|HitBrick_Ver1.vcxproj|E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\UI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2C162CE9-ED3A-4709-AAF9-41A27FA72935}|HitBrick_Ver1.vcxproj|solutionrelative:UI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C162CE9-ED3A-4709-AAF9-41A27FA72935}|HitBrick_Ver1.vcxproj|E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\MouseHit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2C162CE9-ED3A-4709-AAF9-41A27FA72935}|HitBrick_Ver1.vcxproj|solutionrelative:MouseHit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C162CE9-ED3A-4709-AAF9-41A27FA72935}|HitBrick_Ver1.vcxproj|E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\Page\u0026Area.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2C162CE9-ED3A-4709-AAF9-41A27FA72935}|HitBrick_Ver1.vcxproj|solutionrelative:Page\u0026Area.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MouseHit.cpp",
+              "DocumentMoniker": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\MouseHit.cpp",
+              "RelativeDocumentMoniker": "MouseHit.cpp",
+              "ToolTip": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\MouseHit.cpp*",
+              "RelativeToolTip": "MouseHit.cpp*",
+              "ViewState": "AQIAAMYAAAAAAAAAAAAAAMUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-18T01:15:57.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UI.cpp",
+              "DocumentMoniker": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\UI.cpp",
+              "RelativeDocumentMoniker": "UI.cpp",
+              "ToolTip": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\UI.cpp",
+              "RelativeToolTip": "UI.cpp",
+              "ViewState": "AQIAAFcAAAAAAAAAAAA8wMMAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-18T01:16:33.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Page\u0026Area.h",
+              "DocumentMoniker": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\Page\u0026Area.h",
+              "RelativeDocumentMoniker": "Page\u0026Area.h",
+              "ToolTip": "E:\\Code\\CPP\\HitBricks\\HitBrick_Ver2\\HitBrick_Ver2\\Page\u0026Area.h",
+              "RelativeToolTip": "Page\u0026Area.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-18T01:15:42.292Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
